@@ -1,6 +1,6 @@
 ---
 title: "Week of August 31, 2026"
-author: "Your Name"
+author: "Hannah Daniel"
 date: 2026-08-31
 projects:
 ---
