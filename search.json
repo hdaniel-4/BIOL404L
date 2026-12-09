@@ -67,7 +67,7 @@
     "href": "reading-notes/index.html",
     "title": "Reading notes",
     "section": "",
-    "text": "The function quartoutils::make_reading_notes() makes it easy to create and edit a file to jot down reading notes.\nSpecifically, this function creates a new file in the reading-notes subdirectory of the root, using the file name provided through an argument. If such a file already exists, this function quits with an error. The file also automatically gets added to a table of all such files, which is accessible from the “Reading Notes” landing page of the website. This file is also added to the “reading notes” section of each project landing page; this functionality is demonstrated in the video below.\n\n\n\n\n\n\nNoteVideo instructions to create reading notes\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n   \n    \n    \n      Order By\n      Default\n      \n        Title\n      \n      \n        Author\n      \n    \n  \n    \n      \n      \n    \n\n\n\n\n\n\nTitle\n\n\n\nAuthor\n\n\n\nyear\n\n\n\nprojects\n\n\n\nkeywords\n\n\n\n\n\n\n\n\nDemo paper title\n\n\nDemo Author\n\n\n2020\n\n\nproject-1\n\n\n \n\n\n\n\n\n\nchocolate_papers\n\n\n \n\n\n \n\n\n \n\n\n \n\n\n\n\n\n\nNo matching items"
+    "text": "The function quartoutils::make_reading_notes() makes it easy to create and edit a file to jot down reading notes.\nSpecifically, this function creates a new file in the reading-notes subdirectory of the root, using the file name provided through an argument. If such a file already exists, this function quits with an error. The file also automatically gets added to a table of all such files, which is accessible from the “Reading Notes” landing page of the website. This file is also added to the “reading notes” section of each project landing page; this functionality is demonstrated in the video below.\n\n\n\n\n\n\nNoteVideo instructions to create reading notes\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n   \n    \n    \n      Order By\n      Default\n      \n        Title\n      \n      \n        Author\n      \n    \n  \n    \n      \n      \n    \n\n\n\n\n\n\nTitle\n\n\n\nAuthor\n\n\n\nyear\n\n\n\nprojects\n\n\n\nkeywords\n\n\n\n\n\n\n\n\nDemo paper title\n\n\nDemo Author\n\n\n2020\n\n\nproject-1\n\n\n \n\n\n\n\n\n\nchocolate_papers\n\n\n \n\n\n \n\n\nSemester-Project\n\n\n \n\n\n\n\n\n\nNo matching items"
   },
   {
     "objectID": "index.html",
@@ -102,7 +102,7 @@
     "href": "projects/Semester-Project/index.html#reading-notes",
     "title": "Semester-Project",
     "section": "Reading notes",
-    "text": "Reading notes\n\n\n   \n    \n    \n      Order By\n      Default\n      \n        Title\n      \n      \n        Author\n      \n    \n  \n    \n      \n      \n    \n\n\n\n\nyear\nTitle\nAuthor\n\n\n\n\n\nNo matching items"
+    "text": "Reading notes\n\n\n   \n    \n    \n      Order By\n      Default\n      \n        Title\n      \n      \n        Author\n      \n    \n  \n    \n      \n      \n    \n\n\n\n\n\n\nyear\n\n\n\nTitle\n\n\n\nAuthor\n\n\n\n\n\n\n\n\n \n\n\nchocolate_papers\n\n\n \n\n\n\n\n\n\nNo matching items"
   },
   {
     "objectID": "projects/Semester-Project/index.html#weeks-in-which-i-worked-on-this-project",
@@ -424,7 +424,7 @@
     "href": "projects/how-to.html",
     "title": "How to create new projects",
     "section": "",
-    "text": "The function qurtoutils::make_project(projectname = \"...\") simplifies the process of creating a new project subdirectory. A new directory is created under the projects/ directory, using the name specified in the argument projectname.\nThe project has the following directory structure:\n\nfs::dir_tree(\"Semester-Project\")\n\nSemester-Project\n├── idea-note1.qmd\n├── index.qmd\n└── index_files\n    └── mediabag\n\n\nThe index.qmd file for the project will automatically search for weekly meeting notes and reading notes that have the same projects tag as the name for the newly made project."
+    "text": "The function qurtoutils::make_project(projectname = \"...\") simplifies the process of creating a new project subdirectory. A new directory is created under the projects/ directory, using the name specified in the argument projectname.\nThe project has the following directory structure:\n\nfs::dir_tree(\"Semester-Project\")\n\nSemester-Project\n├── idea-note1.qmd\n└── index.qmd\n\n\nThe index.qmd file for the project will automatically search for weekly meeting notes and reading notes that have the same projects tag as the name for the newly made project."
   },
   {
     "objectID": "projects/Semester-Project/idea-note1.html",
